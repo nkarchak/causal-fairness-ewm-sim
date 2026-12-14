@@ -1,0 +1,4 @@
+policy,contact_rate,mean_revenue,mean_welfare,rate_A0,rate_A1,rung1_dp_gap,rung3_cf_gap
+Unaware Profit,0.2,16.41,0.4991,0.2765,0.0584,0.218,0.2155
+Rung-1 Parity,0.2003,15.61,0.5398,0.2002,0.2003,0.0001,0.0105
+Causal EWM,0.2,15.61,0.5395,0.201,0.1981,0.0029,0.0022
